@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Продаж квитків на спорт</title> 
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; } 
+        .result { font-weight: bold; color: #2c3e50; margin-top: 15px; } 
+    </style>
+</head>
+<body>
+    <h3>Підрахунок вартості квитків</h3>
+    <p>Квиток (Сектор А): <strong>250 грн</strong></p>
+    <p>Квиток (Сектор B): <strong>150 грн</strong></p>
+    <p class="result" id="total"></p>
+    <script>
+        let ticketPriceA = 250;
+        let ticketPriceB = 150;
+        let total = ticketPriceA + ticketPriceB; 
+        alert("Загальна сума замовлення: " + total + " грн"); 
+        
+        document.getElementById("total").textContent = "Загальна сума замовлення: " + total + " грн"; 
+    </script>
+</body>
+</html>
