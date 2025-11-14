@@ -12,11 +12,13 @@
     <h3>Підрахунок вартості квитків</h3>
     <p>Квиток (Сектор А): <strong>250 грн</strong></p>
     <p>Квиток (Сектор B): <strong>150 грн</strong></p>
+    <p>Квиток (VIP): <strong>500 грн</strong></p>
     <p class="result" id="total"></p>
     <script>
         let ticketPriceA = 250;
         let ticketPriceB = 150;
-        let total = ticketPriceA + ticketPriceB; 
+        let ticketPriceVIP = 500;
+        let total = ticketPriceA + ticketPriceB + ticketPriceVIP; 
         alert("Загальна сума замовлення: " + total + " грн"); 
         
         document.getElementById("total").textContent = "Загальна сума замовлення: " + total + " грн"; 
